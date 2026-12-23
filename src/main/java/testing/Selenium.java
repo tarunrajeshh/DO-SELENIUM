@@ -1,6 +1,7 @@
 package testing;
 
 import java.time.Duration;
+import java.util.Scanner;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -45,6 +46,9 @@ public class Selenium {
                 throw new AssertionError("Expected: " + expectedTitle
                         + ", Actual: " + actualTitle);
             }
+
+            System.out.println("Press ENTER to close the browser...");
+            new Scanner(System.in).nextLine();
 
         } finally {
             driver.quit();
